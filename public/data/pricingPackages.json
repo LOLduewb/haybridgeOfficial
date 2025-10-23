@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Single Session",
+    "hours": "1 hour",
+    "desc": "",
+    "features": [
+      "Ivy League — 25 000֏",
+      "Top Tier — 20 000֏",
+      "Essential — 15 000֏"
+    ]
+  },
+  {
+    "name": "Two Sessions",
+    "hours": "2 hours",
+    "desc": "",
+    "features": [
+      "Ivy League — 37 000֏",
+      "Top Tier — 32 000֏",
+      "Essential — 27 000֏"
+    ]
+  },
+  {
+    "name": "Full Block",
+    "hours": "3 hours",
+    "desc": "",
+    "features": [
+      "Ivy League — 50 000֏",
+      "Top Tier — 42 000֏",
+      "Essential — 35 000֏"
+    ]
+  }
+]

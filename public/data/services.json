@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Application Strategy & School Selection",
+    "icon": "HiOutlineClipboardCheck",
+    "desc": "Work with mentors to build a smart, realistic university list and create a plan for each application. We help you understand admissions requirements, pick the right fit, set up timelines, and make each deadline stress-free. Get guidance on standardized test planning, extracurriculars, and what universities are really looking for."
+  },
+  {
+    "name": "Personal Statement & Essay Review",
+    "icon": "HiOutlinePencilAlt",
+    "desc": "Receive honest, detailed feedback on your personal statements and supplemental essays. We help you find your real story, avoid common clichés, and craft essays that highlight your strengths and background. We provide editing support at every stage."
+  },
+  {
+    "name": "SAT Preparation & Mentoring",
+    "icon": "HiOutlineBookOpen",
+    "desc": "Work with mentors who scored highly on the SAT and know the exam inside out. We provide tailored study plans, proven strategies, and practice guidance based on what actually works. Beyond tips and tricks, you’ll learn how to manage time, stay focused, and approach each section with confidence. Our mentors share their personal experiences and help you avoid common mistakes, so you can reach your full potential."
+  },  
+  {
+    "name": "University Life & Insider Advice",
+    "icon": "HiOutlineAcademicCap",
+    "desc": "Curious about what daily life is like at Harvard, Yale, or top European universities? Our mentors answer all your questions about campus life, academics, social culture, and adjusting to a new country."
+  },
+  {
+    "name": "Extracurricular & Portfolio Guidance",
+    "icon": "HiOutlineUserGroup",
+    "desc": "Learn how to showcase your activities and achievements beyond grades and test scores. Our mentors help you present your extracurriculars and projects in a way that stands out to admissions."
+  },
+  {
+    "name": "Scholarship Guidance",
+    "icon": "HiOutlineAcademicCap",
+    "desc": "Research and prioritize scholarship opportunities worldwide, then refine essays and forms to maximize award probability."
+  },
+  {
+    "name": "Test Prep Planning & Study Resources",
+    "icon": "HiOutlineBookOpen",
+    "desc": "Get advice on preparing for the SAT, ACT, TOEFL, or other required exams. Our mentors share the strategies, resources, and study plans that worked for them. We focus on efficient prep, time management, and how tests fit into the bigger admissions picture."
+  }
+]

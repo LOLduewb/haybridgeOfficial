@@ -1,0 +1,42 @@
+[
+  {
+    "name": "New York University",
+    "logoURL": "/logos/nyu.png",
+    "mode": "B",
+    "home": true
+  },
+  {
+    "name":  "New York University Shanghai",
+    "logoURL": "/logos/nyu.png",
+    "mode": "B",
+    "home": false
+  },
+  { "name": "Brown University", "logoURL": "/logos/brown.png", "home": true },
+  {
+    "name": "Northwestern University in Qatar",
+    "logoURL": "/logos/northwestern.png"
+  },
+  { "name": "Boston University", "logoURL": "/logos/bu.png" },
+  { "name": "Harvard College", "logoURL": "/logos/harvard.png", "home": true },
+  {
+    "name": "Cornell University",
+    "logoURL": "/logos/cornell.png",
+    "home": true
+  },
+  {
+    "name": "University of California, Berkeley",
+    "logoURL": "/logos/berkeley.png",
+    "mode": "B"
+  },
+  {
+    "name": "NYU Shanghai & Stern School of Business",
+    "logoURL": "/logos/nyush.png"
+  },
+  { "name": "Yale University", "logoURL": "/logos/yale.png", "home": true },
+  {
+    "name:": "Sorbonne Université",
+    "logoURL": "/logos/sorbonne.png",
+    "mode": "B",
+    "home": "true"
+  }
+]

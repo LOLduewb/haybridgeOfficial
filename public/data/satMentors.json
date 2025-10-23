@@ -1,0 +1,38 @@
+[
+  {
+    "id": "eric",
+    "name": "Eric Vartany",
+    "university": "Brown University",
+    "gradYear": 2028,
+    "major": "Mechanical Engineering & Urban Studies",
+    "concentration": "Mechanical Engineering & Urban Studies",
+    "highSchool": "Harvard-Westlake (Los Angeles)",
+    "bio": "Barev! Super excited to meet you guys and help with your college process. I’ve been helping students with college preparation for the past two years at EducationUSA in Yerevan with mentoring and SAT prep. At Brown I am the treasurer for the Armenian Student Association, hosting discussions with prominent speakers like Garo Paylan and director Sareen Hairabedian of the Armenian film My Sweet Land. Outside of Armenian activities, I’m also involved with the jazz program at Brown, performing the alto saxophone at our weekly jam sessions at our student-run coffeehouse. A few of my other hobbies include playing the duduk, being a deluded Manchester United fan, and learning chess with friends.",
+    "photoURL": "/mentorPics/eric.jpg",
+    "universityLogoURL": "/logos/brown.png",
+    "languages": ["Armenian (fluent)", "English (native)"],
+    "linkedin": "https://www.linkedin.com/in/eric-vartany-147591337",
+    "email": "eric_vartany@brown.edu",
+    "phone": "",
+    "packages": [
+      {
+        "id": "pack-1",
+        "name": "Package 1",
+        "hours": "1 hr/meeting",
+        "price": "15 000֏ \u00A0\u00A0|\u00A0\u00A0 $39.00"
+      },
+      {
+        "id": "pack-2",
+        "name": "Package 2",
+        "hours": "2 hrs/meetings",
+        "price": "27 000֏ \u00A0\u00A0|\u00A0\u00A0 $70.00"
+      },
+      {
+        "id": "pack-3",
+        "name": "Package 3",
+        "hours": "3 hrs/meetings",
+        "price": "35 000֏ \u00A0\u00A0|\u00A0\u00A0 $92.00"
+      }
+    ]
+  }
+]

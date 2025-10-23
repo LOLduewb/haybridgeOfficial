@@ -1,0 +1,435 @@
+[
+  {
+    "id": "tigran",
+    "name": "Tigran Sahakyan",
+    "university": "Harvard University",
+    "gradYear": 2028,
+    "major": "Social Studies (Politics, Philosophy and Economics)",
+    "concentration": "Social Studies (Politics, Philosophy and Economics)",
+    "highSchool": "Abovyan High School",
+    "bio": "Hi! My name is Tigran, and I am a sophomore at Harvard College concentrating in Social Studies. So far in my college career, I have taken courses mainly in the Government and History departments and as a combination of these two interests and complemented by Economics, I have chosen the Social Studies concentration. I organize for Harvard Architecture Society, write for Harvard Undergraduate Law Review, Harvard International Review and research in the Institute of Politics about global affairs. I absolutely love my Harvard experience, and there is so much more to it than academics which is why I am super excited to share with you everything that could help you stand out in your applications. I would happily advise you on any part of your application. ",
+    "photoURL": "/mentorPics/tigran.jpg",
+    "universityLogoURL": "/logos/harvard.png",
+    "languages": ["Armenian", "English", "Russian", "Spanish"],
+    "linkedin": "https://www.linkedin.com/in/tigran-sahakyan-b6880733b",
+    "email": "tigransahakyan@college.harvard.edu",
+    "phone": "",
+    "packages": [
+      {
+        "id": "pack-1",
+        "name": "Package 1",
+        "hours": "1 hr/meeting",
+        "price": "25 000֏ \u00A0\u00A0|\u00A0\u00A0 $65.00"
+      },
+      {
+        "id": "pack-2",
+        "name": "Package 2",
+        "hours": "2 hrs/meetings",
+        "price": "37 000֏ \u00A0\u00A0|\u00A0\u00A0 $97.00"
+      },
+      {
+        "id": "pack-3",
+        "name": "Package 3",
+        "hours": "3 hrs/meetings",
+        "price": "50 000֏ \u00A0\u00A0|\u00A0\u00A0 $131.00"
+      }
+    ]
+  },
+  {
+    "id": "eric-college",
+    "calendarId": "eric",
+    "name": "Eric Vartany",
+    "university": "Brown University",
+    "gradYear": 2028,
+    "major": "Mechanical Engineering & Urban Studies",
+    "concentration": "Mechanical Engineering & Urban Studies",
+    "highSchool": "Harvard-Westlake (Los Angeles)",
+    "bio": "Barev! Super excited to meet you guys and help with your college process. I’ve been helping students with college preparation for the past two years at EducationUSA in Yerevan with mentoring and SAT prep. At Brown I am the treasurer for the Armenian Student Association, hosting discussions with prominent speakers like director Sareen Hairabedian of the Armenian film My Sweet Land. Outside of Armenian activities, I’m also involved with the jazz program at Brown, performing the alto saxophone at our weekly jam sessions at our student-run coffeehouse. A few of my other hobbies include playing the duduk, being a deluded Manchester United fan, and learning chess with friends.",
+    "photoURL": "/mentorPics/eric.jpg",
+    "universityLogoURL": "/logos/brown.png",
+    "languages": ["Armenian (fluent)", "English (native)"],
+    "linkedin": "https://www.linkedin.com/in/eric-vartany-147591337",
+    "email": "eric_vartany@brown.edu",
+    "phone": "",
+    "packages": [
+      {
+        "id": "pack-1",
+        "name": "Package 1",
+        "hours": "1 hr/meeting",
+        "price": "25 000֏ \u00A0\u00A0|\u00A0\u00A0 $65.00"
+      },
+      {
+        "id": "pack-2",
+        "name": "Package 2",
+        "hours": "2 hrs/meetings",
+        "price": "37 000֏ \u00A0\u00A0|\u00A0\u00A0 $97.00"
+      },
+      {
+        "id": "pack-3",
+        "name": "Package 3",
+        "hours": "3 hrs/meetings",
+        "price": "50 000֏ \u00A0\u00A0|\u00A0\u00A0 $131.00"
+      }
+    ]
+  },
+  {
+    "id": "manvel",
+    "name": "Manvel Hovhannisyan",
+    "university": "Sorbonne Université",
+    "gradYear": 2029,
+    "major": "Mathematics,Data Science, & AI",
+    "concentration": "Mathematics, Data Science, & AI",
+    "highSchool": "UWC Dilijan",
+    "bio": "Hello Everyone! I am Manvel and I will be majoring in mathematics tailored for AI and data science as my bachelor degree. I will first be studying in Sorbonne Université Abu Dhabi where I will learn French simultaneously with my degree and then I will transfer to Sorbonne Université in Paris. I finished the IB Diploma programme at UWC Dilijan. Aside from academics, I have served as the organizer of the two major conferences in Armenia: LCOY Armenia and DiliMUN 2025 where I closely worked with the administration of both UWCD and UNDP Armenia. I am excited to mentor as I would like to help to build an impressive student portfolio for universities to achieve your dreams; whether it is the essays, academics or extracurriculars. ",
+    "photoURL": "/mentorPics/manvel.jpg",
+    "universityLogoURL": "/logos/sorbonne.png",
+    "languages": ["Armenian", "English", "Russian", "Spanish", "German"],
+    "linkedin": "https://www.linkedin.com/in/manvelhovhannisyan",
+    "email": "hovhannisyanmanvel66@gmail.com",
+    "phone": "+374-98-128-821",
+    "packages": [
+      {
+        "id": "pack-1",
+        "name": "Package 1",
+        "hours": "1 hr/meeting",
+        "price": "20 000֏ \u00A0\u00A0|\u00A0\u00A0 $53.00"
+      },
+      {
+        "id": "pack-2",
+        "name": "Package 2",
+        "hours": "2 hrs/meetings",
+        "price": "32 000֏ \u00A0\u00A0|\u00A0\u00A0 $84.00"
+      },
+      {
+        "id": "pack-3",
+        "name": "Package 3",
+        "hours": "3 hrs/meetings",
+        "price": "42 000֏ \u00A0\u00A0|\u00A0\u00A0 $110.00"
+      }
+    ]
+  },
+  {
+    "id": "grigor",
+    "name": "Grigor Petrosyan",
+    "university": "NYU Shanghai & Stern School of Business",
+    "gradYear": 2026,
+    "major": "Business and Finance (Accounting & Management Track), Minor in Mandarin Chinese",
+    "concentration": "Business and Finance (Accounting & Management Track)",
+    "highSchool": "Givat Haviva (Younited) International School (Israel), Davenport North High School (FLEX Program)",
+    "bio": "Barev everyone! I’m Grigor, a senior at NYU studying Business and Finance with a minor in Mandarin, currently spending my final year between Shanghai and New York. Before NYU, I completed the IB Diploma at GHIS in Israel. I’ve been fortunate to study and work across multiple continents, from launching community projects in Armenia to interning in real estate private equity and deal advisory, mentoring peers as a Resident Assistant at NYU, and collaborating on research projects with professors. Applying to university as an international student can be overwhelming, and I’ve been through every part of the journey: application process, scholarships, essays, interviews, and research programs - you name it. I’m super excited to be a mentor and support you navigate this process, help you tell your story with confidence, and encourage you to aim high.",
+    "photoURL": "/mentorPics/grigor.jpg",
+    "universityLogoURL": "/logos/nyu.png",
+    "languages": ["Armenian", "English", "Russian", "Mandarin Chinese"],
+    "linkedin": "https://www.linkedin.com/in/grigor-petrosyan/",
+    "email": "grigor.petrosyan@nyu.edu",
+    "phone": "",
+    "packages": [
+      {
+        "id": "pack-1",
+        "name": "Package 1",
+        "hours": "1 hr/meeting",
+        "price": "20 000֏ \u00A0\u00A0|\u00A0\u00A0 $53.00"
+      },
+      {
+        "id": "pack-2",
+        "name": "Package 2",
+        "hours": "2 hrs/meetings",
+        "price": "32 000֏ \u00A0\u00A0|\u00A0\u00A0 $84.00"
+      },
+      {
+        "id": "pack-3",
+        "name": "Package 3",
+        "hours": "3 hrs/meetings",
+        "price": "42 000֏ \u00A0\u00A0|\u00A0\u00A0 $110.00"
+      }
+    ]
+  },
+  {
+    "id": "hayk2",
+    "name": "Hayk Ter-Matevosyan",
+    "university": "New York University",
+    "gradYear": 2027,
+    "major": "Interactive Media and Business, Minor in Social Entrepreneurship",
+    "concentration": "Interactive Media and Business, Minor in Social Entrepreneurship",
+    "highSchool": "Anania Shirakatsy Lyceum",
+    "bio": "Hey! I am Hayk, a junior at NYU Shanghai, currently studying away in New York, majoring in Media and Business and pursuing a minor in Social Entrepreneurship. Last year, I served as the President of the Undergraduate Business Association at NYU Shanghai and was a Resident Assistant, further improving my leadership and collaboration skills. I’m currently the Co-President of NYU’s Armenian Students Association, committed to facilitating the active involvement of the university’s Armenian community. I am passionate about entrepreneurship and startups, design, sports, traveling, and social impact. Incredibly excited to contribute to this empowering initiative as a mentor and support you through your application process, providing applicable insights from my experience that will help you stand out and get closer to your goals and dreams!",
+    "photoURL": "/mentorPics/hayk.jpg",
+    "universityLogoURL": "/logos/nyu.png",
+    "languages": ["Armenian", "English", "Russian", "Mandarin Chinese"],
+    "linkedin": "https://www.linkedin.com/in/hayk-ter-matevosyan/",
+    "email": "ht2547@nyu.edu",
+    "phone": "",
+    "packages": [
+      {
+        "id": "pack-1",
+        "name": "Package 1",
+        "hours": "1 hr/meeting",
+        "price": "20 000֏ \u00A0\u00A0|\u00A0\u00A0 $53.00"
+      },
+      {
+        "id": "pack-2",
+        "name": "Package 2",
+        "hours": "2 hrs/meetings",
+        "price": "32 000֏ \u00A0\u00A0|\u00A0\u00A0 $84.00"
+      },
+      {
+        "id": "pack-3",
+        "name": "Package 3",
+        "hours": "3 hrs/meetings",
+        "price": "42 000֏ \u00A0\u00A0|\u00A0\u00A0 $110.00"
+      }
+    ]
+  },
+  {
+    "id": "abraham",
+    "name": "Abraham Hambardzumyan",
+    "university": "University of Toronto",
+    "gradYear": 2029,
+    "major": "Double Major in Neuroscience and Molecular Biology, Immunology and Diseases",
+    "concentration": "Double Major in Neuroscience and Molecular Biology, Immunology and Diseases",
+    "highSchool": "Photon Lyceum",
+    "bio": "Hey there, I’m Abraham! I began my academic journey at the University of Salzburg, where I studied biology for one year before continuing at the University of Toronto, where I’m now a Co-op student double majoring in Neuroscience and Molecular Biology, Immunology and Diseases. My passion is understanding Alzheimer’s disease and neurodegeneration, and that has led me to serve as Co-Representative of Neurology Residents and Data Coordinator at Alzheimer’s Care Armenia, where I help build the country’s first National Dementia Registry . Alongside this work, I co-lead Neurovia and stay active with BrainBee Armenia and the International Youth Neuroscience Association. I know the university application period can feel overwhelming, especially when you are trying to show your potential and stand out in Life/Bio Sciences, where opportunities often seem reserved for graduate students. But here’s the secret I want to share: there are ways to get involved much earlier. Through my own journey, I’ve learned how to find opportunities, build research experience, and grow academically step by step. As a mentor, I’m excited to share those strategies with you, so you can stand out in your applications now and prepare for a future in Life Sciences and medical school",
+    "photoURL": "/mentorPics/abraham.jpg",
+    "universityLogoURL": "/logos/toronto.png",
+    "languages": ["Armenian", "English", "German", "Russian"],
+    "linkedin": "https://am.linkedin.com/in/abraham-hambardzumian-953638266",
+    "email": "abraham.hambardzumyan@mail.utoronto.ca",
+    "phone": "",
+    "packages": [
+      {
+        "id": "pack-1",
+        "name": "Package 1",
+        "hours": "1 hr/meeting",
+        "price": "20 000֏ \u00A0\u00A0|\u00A0\u00A0 $53.00"
+      },
+      {
+        "id": "pack-2",
+        "name": "Package 2",
+        "hours": "2 hrs/meetings",
+        "price": "32 000֏ \u00A0\u00A0|\u00A0\u00A0 $84.00"
+      },
+      {
+        "id": "pack-3",
+        "name": "Package 3",
+        "hours": "3 hrs/meetings",
+        "price": "42 000֏ \u00A0\u00A0|\u00A0\u00A0 $110.00"
+      }
+    ]
+  },
+  {
+    "id": "alex",
+    "name": "Alex Khalatyan",
+    "university": "Northwestern University in Qatar",
+    "gradYear": 2028,
+    "major": "Journalism and Strategic Communication",
+    "concentration": "Journalism and Strategic Communication",
+    "highSchool": "UWC Dilijan",
+    "bio": "Hi! I am Alex, currently majoring in Journalism and Strategic Communication at Northwestern’s global campus in Qatar. I am interested in media studies and documentary filmmaking. Being passionate about media since childhood and finishing the IB Diploma programme in UWC Dilijan, I ended up at NU-Q where I could get my education in a truly global perspective. I also work here at the Admissions Office and as a Course Assistant. I am very happy to share my skills and knowledge and help Armenian students navigate their college admissions journey. I can help applicants throughout the application period, from building a competitive portfolio to staying up to date with application requirements.",
+    "photoURL": "/mentorPics/alex.jpg",
+    "universityLogoURL": "/logos/northwestern.png",
+    "languages": ["Armenian", "English", "Russian", "Greek"],
+    "linkedin": "https://www.linkedin.com/in/alexander-khalatyan-04865a145/",
+    "email": "alexandrkhalatyan2028@u.northwestern.edu",
+    "phone": "",
+    "packages": [
+      {
+        "id": "pack-1",
+        "name": "Package 1",
+        "hours": "1 hr/meeting",
+        "price": "20 000֏ \u00A0\u00A0|\u00A0\u00A0 $53.00"
+      },
+      {
+        "id": "pack-2",
+        "name": "Package 2",
+        "hours": "2 hrs/meetings",
+        "price": "32 000֏ \u00A0\u00A0|\u00A0\u00A0 $84.00"
+      },
+      {
+        "id": "pack-3",
+        "name": "Package 3",
+        "hours": "3 hrs/meetings",
+        "price": "42 000֏ \u00A0\u00A0|\u00A0\u00A0 $110.00"
+      }
+    ]
+  },
+  {
+    "id": "samvel",
+    "name": "Samvel Davtyan",
+    "university": "Royal Academy of Music in London",
+    "gradYear": 2028,
+    "major": "Trombone (Performing Art)",
+    "concentration": "Trombone (Performing Art)",
+    "highSchool": "Karen Demirchyan High School",
+    "bio": " Hello, my name is Samvel (Sam) and I’m currently in my sophomore year as a music student at the Royal Academy of Music, where I study trombone. I’m passionate about performing, collaborating with other musicians, and exploring new ways to connect music with different audiences. I first came to RAM after being inspired by its world-class faculty and the vibrant community of artists it fosters. My path to RAM was not easy, and I faced many difficulties and challenges along the way, which is why I’m passionate about helping others navigate their own journeys.",
+    "photoURL": "/mentorPics/samvel.jpg",
+    "universityLogoURL": "/logos/ram.png",
+    "languages": ["Armenian", "English", "Russian"],
+    "linkedin": "",
+    "email": "davtyansamvel@icloud.com",
+    "phone": "",
+    "packages": [
+      {
+        "id": "pack-1",
+        "name": "Package 1",
+        "hours": "1 hr/meeting",
+        "price": "20 000֏ \u00A0\u00A0|\u00A0\u00A0 $53.00"
+      },
+      {
+        "id": "pack-2",
+        "name": "Package 2",
+        "hours": "2 hrs/meetings",
+        "price": "32 000֏ \u00A0\u00A0|\u00A0\u00A0 $84.00"
+      },
+      {
+        "id": "pack-3",
+        "name": "Package 3",
+        "hours": "3 hrs/meetings",
+        "price": "42 000֏ \u00A0\u00A0|\u00A0\u00A0 $110.00"
+      }
+    ]
+  },
+  {
+    "id": "meri",
+    "name": "Meri Avetisyan",
+    "university": "Minerva University",
+    "gradYear": 2027,
+    "major": "Computational Sciences, Minor in Sustainability",
+    "concentration": "Computational Sciences",
+    "highSchool": "Photon Lyceum",
+    "bio": "Hi everyone! I’m Meri, I’m a rising junior at Minerva University, I spent the previous academic year in Taiwan and South Korea, and I’m going to Argentina for my next semester. I study Applied Problem Solving and Data Science and Statistics with a minor in Sustainability. Problem-solving has been one of my favorite things in life since I was a kid and currently I am interested in problem-solving in the sphere of Sustainability. Thanks to Minerva’s global learning model I’ve had the chance to engage in various professional development opportunities across multiple continents. During my free time I like to explore every corner of the city that I’m living in at the moment, participate in student initiatives such as the book club and community service, and work on personal projects. I am excited to see the rising interest of Armenian students in studying abroad for university, and I understand all the uncertainty and the lack of support in this process. Having gone through it myself, I hope to be someone who can answer questions for students when they do not know who to ask.",
+    "photoURL": "/mentorPics/meri.jpg",
+    "universityLogoURL": "/logos/minerva.png",
+    "languages": ["Armenian", "English", "Russian", "Spanish"],
+    "linkedin": "https://www.linkedin.com/in/meri-avetisyan-a79194297/ ",
+    "email": "meri@uni.minerva.edu",
+    "phone": "",
+    "packages": [
+      {
+        "id": "pack-1",
+        "name": "Package 1",
+        "hours": "1 hr/meeting",
+        "price": "20 000֏ \u00A0\u00A0|\u00A0\u00A0 $53.00"
+      },
+      {
+        "id": "pack-2",
+        "name": "Package 2",
+        "hours": "2 hrs/meetings",
+        "price": "32 000֏ \u00A0\u00A0|\u00A0\u00A0 $84.00"
+      },
+      {
+        "id": "pack-3",
+        "name": "Package 3",
+        "hours": "3 hrs/meetings",
+        "price": "42 000֏ \u00A0\u00A0|\u00A0\u00A0 $110.00"
+      }
+    ]
+  },
+  {
+    "id": "karo",
+    "name": "Karo Harutyunyan",
+    "university": "Northwestern University",
+    "gradYear": 2028,
+    "major": "Economics and Political Science",
+    "concentration": "Economics and Political Science",
+    "highSchool": "Oshakan M. Mashtots Secondary School",
+    "bio": "Hi everyone! My name is Karo Harutyunyan, and I’m an undergraduate student at Northwestern University, where I’m majoring in Economics and Political Science, with a certificate in Sustainability and Energy. My academic and career interests lie at the intersection of public policy, sustainable development, and international trade. On campus, I’m actively involved in several consulting and business clubs, as well as the Armenian Student Association.Starting this fall, I’ll also be serving as an Atlas mentor at Northwestern, supporting first-generation, low-income international students as they navigate and adjust to college life. Having gone through the application process myself with limited guidance, I’m especially passionate about helping Armenian students gain the support and information they need to succeed in their university application journey.",
+    "photoURL": "/mentorPics/karo.jpg",
+    "universityLogoURL": "/logos/northwestern2.png",
+    "languages": ["Armenian", "Russian", "English", "French"],
+    "linkedin": "https://www.linkedin.com/in/karo-harutyunyan",
+    "email": "karoharutyunyan2028@u.northwestern.edu",
+    "phone": "",
+    "packages": [
+      {
+        "id": "pack-1",
+        "name": "Package 1",
+        "hours": "1 hr/meeting",
+        "price": "20 000֏ \u00A0\u00A0|\u00A0\u00A0 $53.00"
+      },
+      {
+        "id": "pack-2",
+        "name": "Package 2",
+        "hours": "2 hrs/meetings",
+        "price": "32 000֏ \u00A0\u00A0|\u00A0\u00A0 $84.00"
+      },
+      {
+        "id": "pack-3",
+        "name": "Package 3",
+        "hours": "3 hrs/meetings",
+        "price": "42 000֏ \u00A0\u00A0|\u00A0\u00A0 $110.00"
+      }
+    ]
+  },
+  {
+    "id": "milena",
+    "name": "Milena Arakelyan",
+    "university": "University of York Europe Campus",
+    "gradYear": 2027,
+    "major": "Business Studies, Accounting and Finance",
+    "concentration": "Business Studies, Accounting and Finance",
+    "highSchool": "N119 High School after B. Jamkotchyan",
+    "bio": "Hi! I am Milena Arakelyan, a student who is into career development and continuous growth. I'm currently pursuing a BA in Business Studies at CITY College, University of York Europe Campus in Thessaloniki, with a full tuition scholarship. My academic focus includes finance, marketing, and data analysis, and I enjoy applying these skills through organizations. Back in high school, I was deeply involved in leadership and community—founding the first Science Club and joining peer-learning initiatives. I’m really excited to mentor because I know how valuable guidance can be when managing both academics and personal growth. I want to support others the way I wish I had support when starting out.",
+    "photoURL": "/mentorPics/milena.jpg",
+    "universityLogoURL": "/logos/york.png",
+    "languages": ["Armenian", "English", "Russian", "French"],
+    "linkedin": "https://www.linkedin.com/in/milenaarakelyan/",
+    "email": "milena.arakelyan10@gmail.com",
+    "phone": "+374-43-460-960",
+    "packages": [
+      {
+        "id": "pack-1",
+        "name": "Package 1",
+        "hours": "1 hr/meeting",
+        "price": "15 000֏ \u00A0\u00A0|\u00A0\u00A0 $40.00"
+      },
+      {
+        "id": "pack-2",
+        "name": "Package 2",
+        "hours": "2 hrs/meetings",
+        "price": "27 000֏ \u00A0\u00A0|\u00A0\u00A0 $71.00"
+      },
+      {
+        "id": "pack-3",
+        "name": "Package 3",
+        "hours": "3 hrs/meetings",
+        "price": "35 000֏ \u00A0\u00A0|\u00A0\u00A0 $92.00"
+      }
+    ]
+  },
+  {
+    "id": "lusine",
+    "name": "Lusine Piryan",
+    "university": "LCC International University",
+    "gradYear": 2027,
+    "major": "International Relations and Development ",
+    "concentration": "International Relations and Development",
+    "highSchool": "Achanan Secondary School ",
+    "bio": "Barev! I’m Lusine, a rising sophomore at LCC International University in Lithuania, majoring in International Relations and Development. I’m passionate about law, justice, and global affairs,  which led me to this field. Being actively involved in student life, I’ve served as the Events Coordinator in the Student Council, organizing initiatives like TEDxLCCUniversity and more. Next year, I’ll also be a First-Year Seminar Leader, supporting freshmen as they begin their journey. I chose LCC for its international, student-centered environment and liberal arts approach, which supports both academic and personal growth. I’m excited to mentor because I understand how challenging this journey can be, and I want to help Armenian students feel guided and supported to find the university that’s truly right for them. ",
+    "photoURL": "/mentorPics/lusine.jpg",
+    "universityLogoURL": "/logos/lcc.png",
+    "languages": ["Armenian", "English", "Russian", "Lithuanian"],
+    "linkedin": "https://www.linkedin.com/in/lusine-piryan-87719327a/",
+    "email": "lusinepiryan7@gmail.com",
+    "phone": "+374-43-460-960",
+    "packages": [
+      {
+        "id": "pack-1",
+        "name": "Package 1",
+        "hours": "1 hr/meeting",
+        "price": "15 000֏ \u00A0\u00A0|\u00A0\u00A0 $40.00"
+      },
+      {
+        "id": "pack-2",
+        "name": "Package 2",
+        "hours": "2 hrs/meetings",
+        "price": "27 000֏ \u00A0\u00A0|\u00A0\u00A0 $71.00"
+      },
+      {
+        "id": "pack-3",
+        "name": "Package 3",
+        "hours": "3 hrs/meetings",
+        "price": "35 000֏ \u00A0\u00A0|\u00A0\u00A0 $92.00"
+      }
+    ]
+  }
+]
